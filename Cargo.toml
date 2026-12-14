@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/beypass-protocol",
+    "crates/beypass-analysis",
+    "crates/beypass-link",
+    "crates/beypass-store",
+    "crates/beypass-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/outsmartchad/open-beybattle-pass"
+authors = ["Vincent So <https://outsmartchad.com>"]
+
+[workspace.dependencies]
+beypass-protocol = { path = "crates/beypass-protocol" }
+beypass-analysis = { path = "crates/beypass-analysis" }
+beypass-link = { path = "crates/beypass-link" }
+beypass-store = { path = "crates/beypass-store" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+uuid = "1"
+hex = "0.4"
+tokio = { version = "1", features = ["sync", "time", "rt-multi-thread", "macros", "signal"] }
+futures = "0.3"
+async-trait = "0.1"
+tracing = "0.1"
+
+[profile.release]
+lto = true
+strip = true

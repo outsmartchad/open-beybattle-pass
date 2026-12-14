@@ -1,0 +1,11 @@
+[package]
+name = "beypass-analysis"
+description = "Launch kinematics, session consistency metrics, and ASCII velocity-curve visualization for Beybattle Pass data"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+beypass-protocol.workspace = true
+serde.workspace = true

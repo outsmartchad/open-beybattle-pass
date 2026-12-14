@@ -1,0 +1,13 @@
+[package]
+name = "beypass-protocol"
+description = "Pure-Rust reverse-engineered BLE GATT protocol decoder for the Takara Tomy Beybattle Pass (BX-09 / BEYBLADE_TOOL01)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+hex.workspace = true
